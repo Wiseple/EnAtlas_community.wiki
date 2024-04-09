@@ -1,6 +1,7 @@
 # EnAtlas 사용방법
-전자정부 프레임워크 기반의 샘플 프로그램을 등록하고 프로젝트의 분석후 결과를 확인하는 기능을 확인하는 내용을 따라가 본다. 
-샘플 프로그램은 위치는 https://github.com/eGovFramework/egovframe-template-simple-backend 이다.
+전자정부 프레임워크 기반의 샘플 프로그램을 등록하고 프로젝트의 분석후 결과를 확인하는 순서로 진행한다.   
+샘플 프로그램은 위치는 https://github.com/eGovFramework/egovframe-template-simple-backend 이다.  
+예제를 확인하고 사용자가 보유한 전자정부프레임기반(MyBatis 사용) 프로그램으로 프로젝트 등록 한다. 
 
 ## 프로젝트 등록
 1. 샘플 프로그램의 페이지로 이동한다. 
